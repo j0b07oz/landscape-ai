@@ -102,7 +102,10 @@ def _generate_plan_png(resolution: str) -> Path:
     render_layout_svg(str(svg_path))
 
     if cairosvg is None:
-        raise RuntimeError("cairosvg is required to render plan mode output.")
+        raise RuntimeError(
+            "cairosvg is required to render plan mode output. "
+            "Install it with: pip install landscape-ai[render]"
+        )
     cairosvg.svg2png(
         url=str(svg_path),
         write_to=str(png_path),
