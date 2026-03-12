@@ -1,0 +1,186 @@
+{
+  "modern_minimalist": {
+    "description": "Crisp geometry, limited palette, bold evergreens and clean hardscape lines.",
+    "color_scheme": {
+      "lawn": "#8cbc70",
+      "planting_bed": "#4e7e4c",
+      "hardscape_patio": "#7e7a73",
+      "hardscape_path": "#9f988f",
+      "water_feature": "#5a87b5"
+    },
+    "material_choices": {
+      "patio": "concrete_pavers",
+      "path": "decomposed_granite",
+      "mulch": "hardwood_mulch"
+    },
+    "plant_palette": ["Boxwood", "Muhly Grass", "Dwarf Yaupon Holly"],
+    "zones": [
+      {
+        "zone_type": "lawn",
+        "label": "Open Lawn",
+        "shape_points": [{"x": 0.05, "y": 0.1}, {"x": 0.95, "y": 0.1}, {"x": 0.95, "y": 0.65}, {"x": 0.05, "y": 0.65}]
+      },
+      {
+        "zone_type": "hardscape_patio",
+        "label": "Patio",
+        "material": "concrete_pavers",
+        "shape_points": [{"x": 0.65, "y": 0.68}, {"x": 0.93, "y": 0.68}, {"x": 0.93, "y": 0.95}, {"x": 0.65, "y": 0.95}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Foundation Bed",
+        "material": "hardwood_mulch",
+        "shape_points": [{"x": 0.08, "y": 0.7}, {"x": 0.6, "y": 0.7}, {"x": 0.6, "y": 0.93}, {"x": 0.08, "y": 0.93}]
+      }
+    ]
+  },
+  "cottage_garden": {
+    "description": "Layered drifts of perennials and shrubs with curving edges and color.",
+    "color_scheme": {
+      "lawn": "#87bf76",
+      "planting_bed": "#5f8f59",
+      "hardscape_path": "#b7a58f",
+      "accent": "#bf6d4f"
+    },
+    "material_choices": {
+      "path": "flagstone",
+      "mulch": "pine_straw"
+    },
+    "plant_palette": ["Hydrangea", "Daylily", "Coneflower", "Salvia"],
+    "zones": [
+      {
+        "zone_type": "planting_bed",
+        "label": "Perennial Border",
+        "material": "pine_straw",
+        "shape_points": [{"x": 0.04, "y": 0.12}, {"x": 0.96, "y": 0.12}, {"x": 0.96, "y": 0.38}, {"x": 0.04, "y": 0.38}]
+      },
+      {
+        "zone_type": "hardscape_path",
+        "label": "Garden Path",
+        "material": "flagstone",
+        "shape_points": [{"x": 0.45, "y": 0.4}, {"x": 0.55, "y": 0.4}, {"x": 0.55, "y": 0.95}, {"x": 0.45, "y": 0.95}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Mixed Border",
+        "material": "pine_straw",
+        "shape_points": [{"x": 0.06, "y": 0.45}, {"x": 0.4, "y": 0.45}, {"x": 0.4, "y": 0.95}, {"x": 0.06, "y": 0.95}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Mixed Border",
+        "material": "pine_straw",
+        "shape_points": [{"x": 0.6, "y": 0.45}, {"x": 0.94, "y": 0.45}, {"x": 0.94, "y": 0.95}, {"x": 0.6, "y": 0.95}]
+      }
+    ]
+  },
+  "xeriscape": {
+    "description": "Water-wise layout using drought tolerant plants and permeable hardscape.",
+    "color_scheme": {
+      "lawn": "#a6b578",
+      "planting_bed": "#7d8f53",
+      "hardscape_path": "#b59f78",
+      "accent": "#c5794c"
+    },
+    "material_choices": {
+      "path": "decomposed_granite",
+      "mulch": "hardwood_mulch"
+    },
+    "plant_palette": ["Lantana", "Yucca", "Muhly Grass", "Agave"],
+    "zones": [
+      {
+        "zone_type": "hardscape_path",
+        "label": "DG Path",
+        "material": "decomposed_granite",
+        "shape_points": [{"x": 0.08, "y": 0.12}, {"x": 0.18, "y": 0.12}, {"x": 0.86, "y": 0.92}, {"x": 0.76, "y": 0.92}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Dry Bed A",
+        "material": "hardwood_mulch",
+        "shape_points": [{"x": 0.02, "y": 0.08}, {"x": 0.42, "y": 0.08}, {"x": 0.3, "y": 0.7}, {"x": 0.02, "y": 0.7}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Dry Bed B",
+        "material": "hardwood_mulch",
+        "shape_points": [{"x": 0.58, "y": 0.2}, {"x": 0.98, "y": 0.2}, {"x": 0.98, "y": 0.95}, {"x": 0.66, "y": 0.95}]
+      }
+    ]
+  },
+  "woodland_naturalistic": {
+    "description": "Layered canopy and understory planting with meandering paths and shade interest.",
+    "color_scheme": {
+      "lawn": "#7da66e",
+      "planting_bed": "#476d46",
+      "hardscape_path": "#9f8d75",
+      "tree": "#2f5a3a"
+    },
+    "material_choices": {
+      "path": "pea_gravel",
+      "mulch": "pine_straw"
+    },
+    "plant_palette": ["Oakleaf Hydrangea", "Fern", "Sweetspire", "River Birch"],
+    "zones": [
+      {
+        "zone_type": "tree",
+        "label": "Canopy Tree",
+        "shape_points": [{"x": 0.25, "y": 0.25}, {"x": 0.32, "y": 0.22}, {"x": 0.39, "y": 0.25}, {"x": 0.42, "y": 0.32}, {"x": 0.39, "y": 0.39}, {"x": 0.32, "y": 0.42}, {"x": 0.25, "y": 0.39}, {"x": 0.22, "y": 0.32}]
+      },
+      {
+        "zone_type": "hardscape_path",
+        "label": "Woodland Walk",
+        "material": "pea_gravel",
+        "shape_points": [{"x": 0.45, "y": 0.15}, {"x": 0.55, "y": 0.15}, {"x": 0.8, "y": 0.88}, {"x": 0.7, "y": 0.88}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Shade Bed",
+        "material": "pine_straw",
+        "shape_points": [{"x": 0.05, "y": 0.5}, {"x": 0.6, "y": 0.5}, {"x": 0.6, "y": 0.95}, {"x": 0.05, "y": 0.95}]
+      }
+    ]
+  },
+  "southern_traditional": {
+    "description": "Balanced formal layout with evergreen structure, flowering accents, and warm materials.",
+    "color_scheme": {
+      "lawn": "#84ba68",
+      "planting_bed": "#477d3f",
+      "hardscape_patio": "#9a8f81",
+      "hardscape_path": "#b0a28f",
+      "accent": "#b85f45"
+    },
+    "material_choices": {
+      "patio": "flagstone",
+      "path": "concrete_pavers",
+      "mulch": "pine_straw"
+    },
+    "plant_palette": ["Dwarf Yaupon Holly", "Loropetalum", "Knockout Rose", "Gardenia", "Muhly Grass"],
+    "zones": [
+      {
+        "zone_type": "lawn",
+        "label": "Front Lawn",
+        "shape_points": [{"x": 0.05, "y": 0.06}, {"x": 0.95, "y": 0.06}, {"x": 0.95, "y": 0.56}, {"x": 0.05, "y": 0.56}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Foundation Planting",
+        "material": "pine_straw",
+        "shape_points": [{"x": 0.08, "y": 0.58}, {"x": 0.92, "y": 0.58}, {"x": 0.92, "y": 0.74}, {"x": 0.08, "y": 0.74}]
+      },
+      {
+        "zone_type": "hardscape_patio",
+        "label": "Rear Patio",
+        "material": "flagstone",
+        "shape_points": [{"x": 0.56, "y": 0.76}, {"x": 0.92, "y": 0.76}, {"x": 0.92, "y": 0.95}, {"x": 0.56, "y": 0.95}]
+      },
+      {
+        "zone_type": "hardscape_path",
+        "label": "Walkway",
+        "material": "concrete_pavers",
+        "shape_points": [{"x": 0.45, "y": 0.56}, {"x": 0.55, "y": 0.56}, {"x": 0.55, "y": 0.95}, {"x": 0.45, "y": 0.95}]
+      }
+    ]
+  }
+}
+

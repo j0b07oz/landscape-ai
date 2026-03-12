@@ -1,0 +1,26 @@
+[project]
+name = "landscape-ai"
+version = "0.1.0"
+description = "Landscape design MCP server and Claude skill"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastmcp>=0.7.0",
+  "pydantic>=2.8.0",
+  "pillow>=10.4.0",
+  "svgwrite>=1.4.3",
+  "cairosvg>=2.7.1",
+]
+
+[project.scripts]
+landscape-ai-server = "mcp_server.server:main"
+landscape-ai-test = "tests.integration_test:main"
+
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_server*"]
+

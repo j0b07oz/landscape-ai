@@ -1,0 +1,3 @@
+[console_scripts]
+landscape-ai-server = mcp_server.server:main
+landscape-ai-test = tests.integration_test:main

@@ -1,0 +1,5480 @@
+[
+  {
+    "id": "plant-0001",
+    "common_name": "Dwarf Yaupon Holly",
+    "scientific_name": "Ilex vomitoria",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Yaupon Holly is a shrub option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0002",
+    "common_name": "Dwarf Dwarf Yaupon Holly",
+    "scientific_name": "Ilex vomitoria 'Nana'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3.25,
+    "mature_spread_ft": 3.25,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Dwarf Yaupon Holly is a shrub option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0003",
+    "common_name": "Dwarf Yaupon Holly 'Select'",
+    "scientific_name": "Ilex vomitoria 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Yaupon Holly 'Select' is a shrub option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0004",
+    "common_name": "Loropetalum",
+    "scientific_name": "Loropetalum chinense",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 8,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": false,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "screen"
+    ],
+    "maintenance": "medium",
+    "description": "Loropetalum is a shrub option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0005",
+    "common_name": "Dwarf Loropetalum",
+    "scientific_name": "Loropetalum chinense 'Nana'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 5.2,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": false,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "screen"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Loropetalum is a shrub option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0006",
+    "common_name": "Loropetalum 'Select'",
+    "scientific_name": "Loropetalum chinense 'Select'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 8,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": false,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "screen"
+    ],
+    "maintenance": "medium",
+    "description": "Loropetalum 'Select' is a shrub option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0007",
+    "common_name": "Knockout Rose",
+    "scientific_name": "Rosa x",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "border",
+      "foundation"
+    ],
+    "maintenance": "medium",
+    "description": "Knockout Rose is a shrub option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0008",
+    "common_name": "Dwarf Knockout Rose",
+    "scientific_name": "Rosa x 'Nana'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 2.6,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "border",
+      "foundation"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Knockout Rose is a shrub option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0009",
+    "common_name": "Knockout Rose 'Select'",
+    "scientific_name": "Rosa x 'Select'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "border",
+      "foundation"
+    ],
+    "maintenance": "medium",
+    "description": "Knockout Rose 'Select' is a shrub option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0010",
+    "common_name": "Dwarf Gardenia",
+    "scientific_name": "Gardenia jasminoides",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "accent"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Gardenia is a shrub option for zones 7b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0011",
+    "common_name": "Dwarf Dwarf Gardenia",
+    "scientific_name": "Gardenia jasminoides 'Nana'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1.95,
+    "mature_spread_ft": 1.95,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "accent"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Dwarf Gardenia is a shrub option for zones 7b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0012",
+    "common_name": "Dwarf Gardenia 'Select'",
+    "scientific_name": "Gardenia jasminoides 'Select'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "accent"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Gardenia 'Select' is a shrub option for zones 7b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0013",
+    "common_name": "Boxwood",
+    "scientific_name": "Buxus sempervirens",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Boxwood is a shrub option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0014",
+    "common_name": "Dwarf Boxwood",
+    "scientific_name": "Buxus sempervirens 'Nana'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 2.6,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Boxwood is a shrub option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0015",
+    "common_name": "Boxwood 'Select'",
+    "scientific_name": "Buxus sempervirens 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Boxwood 'Select' is a shrub option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0016",
+    "common_name": "Indian Hawthorn",
+    "scientific_name": "Rhaphiolepis indica",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Indian Hawthorn is a shrub option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0017",
+    "common_name": "Dwarf Indian Hawthorn",
+    "scientific_name": "Rhaphiolepis indica 'Nana'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 2.6,
+    "mature_spread_ft": 3.25,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Indian Hawthorn is a shrub option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0018",
+    "common_name": "Indian Hawthorn 'Select'",
+    "scientific_name": "Rhaphiolepis indica 'Select'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Indian Hawthorn 'Select' is a shrub option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0019",
+    "common_name": "Nandina",
+    "scientific_name": "Nandina domestica",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "low",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "screen"
+    ],
+    "maintenance": "medium",
+    "description": "Nandina is a shrub option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0020",
+    "common_name": "Dwarf Nandina",
+    "scientific_name": "Nandina domestica 'Nana'",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "low",
+    "mature_height_ft": 3.9,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "screen"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Nandina is a shrub option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0021",
+    "common_name": "Nandina 'Select'",
+    "scientific_name": "Nandina domestica 'Select'",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "low",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "screen"
+    ],
+    "maintenance": "medium",
+    "description": "Nandina 'Select' is a shrub option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0022",
+    "common_name": "Wax Myrtle",
+    "scientific_name": "Morella cerifera",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 12,
+    "mature_spread_ft": 10,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "screen",
+      "native"
+    ],
+    "maintenance": "medium",
+    "description": "Wax Myrtle is a shrub option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0023",
+    "common_name": "Dwarf Wax Myrtle",
+    "scientific_name": "Morella cerifera 'Nana'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 7.8,
+    "mature_spread_ft": 6.5,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "screen",
+      "native"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Wax Myrtle is a shrub option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0024",
+    "common_name": "Wax Myrtle 'Select'",
+    "scientific_name": "Morella cerifera 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 12,
+    "mature_spread_ft": 10,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "screen",
+      "native"
+    ],
+    "maintenance": "medium",
+    "description": "Wax Myrtle 'Select' is a shrub option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0025",
+    "common_name": "Abelia",
+    "scientific_name": "Abelia x grandiflora",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Abelia is a shrub option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0026",
+    "common_name": "Dwarf Abelia",
+    "scientific_name": "Abelia x grandiflora 'Nana'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 3.25,
+    "mature_spread_ft": 3.25,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Abelia is a shrub option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0027",
+    "common_name": "Abelia 'Select'",
+    "scientific_name": "Abelia x grandiflora 'Select'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Abelia 'Select' is a shrub option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0028",
+    "common_name": "Camellia",
+    "scientific_name": "Camellia japonica",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 10,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "specimen",
+      "foundation"
+    ],
+    "maintenance": "medium",
+    "description": "Camellia is a shrub option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0029",
+    "common_name": "Dwarf Camellia",
+    "scientific_name": "Camellia japonica 'Nana'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 6.5,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "specimen",
+      "foundation"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Camellia is a shrub option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0030",
+    "common_name": "Camellia 'Select'",
+    "scientific_name": "Camellia japonica 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 10,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "specimen",
+      "foundation"
+    ],
+    "maintenance": "medium",
+    "description": "Camellia 'Select' is a shrub option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0031",
+    "common_name": "Azalea",
+    "scientific_name": "Rhododendron spp.",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Azalea is a shrub option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0032",
+    "common_name": "Dwarf Azalea",
+    "scientific_name": "Rhododendron spp. 'Nana'",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 3.25,
+    "mature_spread_ft": 3.25,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Azalea is a shrub option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0033",
+    "common_name": "Azalea 'Select'",
+    "scientific_name": "Rhododendron spp. 'Select'",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "border"
+    ],
+    "maintenance": "medium",
+    "description": "Azalea 'Select' is a shrub option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0034",
+    "common_name": "Distylium",
+    "scientific_name": "Distylium x",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "low",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Distylium is a shrub option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0035",
+    "common_name": "Dwarf Distylium",
+    "scientific_name": "Distylium x 'Nana'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "low",
+    "mature_height_ft": 2.6,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Distylium is a shrub option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0036",
+    "common_name": "Distylium 'Select'",
+    "scientific_name": "Distylium x 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "low",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "hedge"
+    ],
+    "maintenance": "medium",
+    "description": "Distylium 'Select' is a shrub option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0037",
+    "common_name": "Hosta",
+    "scientific_name": "Hosta spp.",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 2,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "shade_garden",
+      "groundcover"
+    ],
+    "maintenance": "low",
+    "description": "Hosta is a perennial shade option for zones 5a-8a with shade sun preference."
+  },
+  {
+    "id": "plant-0038",
+    "common_name": "Hosta Compact",
+    "scientific_name": "Hosta spp. 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 1.3,
+    "mature_spread_ft": 1.95,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "shade_garden",
+      "groundcover"
+    ],
+    "maintenance": "low",
+    "description": "Hosta Compact is a perennial shade option for zones 5a-8a with shade sun preference."
+  },
+  {
+    "id": "plant-0039",
+    "common_name": "Hosta 'Select'",
+    "scientific_name": "Hosta spp. 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 2,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "shade_garden",
+      "groundcover"
+    ],
+    "maintenance": "low",
+    "description": "Hosta 'Select' is a perennial shade option for zones 5a-8a with shade sun preference."
+  },
+  {
+    "id": "plant-0040",
+    "common_name": "Japanese Painted Fern",
+    "scientific_name": "Athyrium niponicum",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 2,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "shade_garden",
+      "groundcover"
+    ],
+    "maintenance": "low",
+    "description": "Japanese Painted Fern is a perennial shade option for zones 5a-8a with shade sun preference."
+  },
+  {
+    "id": "plant-0041",
+    "common_name": "Japanese Painted Fern Compact",
+    "scientific_name": "Athyrium niponicum 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 1.3,
+    "mature_spread_ft": 1.3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "shade_garden",
+      "groundcover"
+    ],
+    "maintenance": "low",
+    "description": "Japanese Painted Fern Compact is a perennial shade option for zones 5a-8a with shade sun preference."
+  },
+  {
+    "id": "plant-0042",
+    "common_name": "Japanese Painted Fern 'Select'",
+    "scientific_name": "Athyrium niponicum 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 2,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "shade_garden",
+      "groundcover"
+    ],
+    "maintenance": "low",
+    "description": "Japanese Painted Fern 'Select' is a perennial shade option for zones 5a-8a with shade sun preference."
+  },
+  {
+    "id": "plant-0043",
+    "common_name": "Astilbe",
+    "scientific_name": "Astilbe chinensis",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "high",
+    "mature_height_ft": 2.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "shade_garden",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Astilbe is a perennial shade option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0044",
+    "common_name": "Astilbe Compact",
+    "scientific_name": "Astilbe chinensis 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "high",
+    "mature_height_ft": 1.62,
+    "mature_spread_ft": 1.3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "shade_garden",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Astilbe Compact is a perennial shade option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0045",
+    "common_name": "Astilbe 'Select'",
+    "scientific_name": "Astilbe chinensis 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "high",
+    "mature_height_ft": 2.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "shade_garden",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Astilbe 'Select' is a perennial shade option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0046",
+    "common_name": "Caladium",
+    "scientific_name": "Caladium bicolor",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1.5,
+    "mature_spread_ft": 1.5,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "accent",
+      "shade_garden"
+    ],
+    "maintenance": "low",
+    "description": "Caladium is a perennial shade option for zones 8a-9b with part sun preference."
+  },
+  {
+    "id": "plant-0047",
+    "common_name": "Caladium Compact",
+    "scientific_name": "Caladium bicolor 'Compacta'",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 0.98,
+    "mature_spread_ft": 0.98,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "accent",
+      "shade_garden"
+    ],
+    "maintenance": "low",
+    "description": "Caladium Compact is a perennial shade option for zones 8a-9b with part sun preference."
+  },
+  {
+    "id": "plant-0048",
+    "common_name": "Caladium 'Select'",
+    "scientific_name": "Caladium bicolor 'Select'",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1.5,
+    "mature_spread_ft": 1.5,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "lavender",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "accent",
+      "shade_garden"
+    ],
+    "maintenance": "low",
+    "description": "Caladium 'Select' is a perennial shade option for zones 8a-9b with part sun preference."
+  },
+  {
+    "id": "plant-0049",
+    "common_name": "Oakleaf Hydrangea",
+    "scientific_name": "Hydrangea quercifolia",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 7,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "native",
+      "specimen"
+    ],
+    "maintenance": "medium",
+    "description": "Oakleaf Hydrangea is a shrub option for zones 5b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0050",
+    "common_name": "Dwarf Oakleaf Hydrangea",
+    "scientific_name": "Hydrangea quercifolia 'Nana'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 4.55,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "native",
+      "specimen"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Oakleaf Hydrangea is a shrub option for zones 5b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0051",
+    "common_name": "Oakleaf Hydrangea 'Select'",
+    "scientific_name": "Hydrangea quercifolia 'Select'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 7,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "native",
+      "specimen"
+    ],
+    "maintenance": "medium",
+    "description": "Oakleaf Hydrangea 'Select' is a shrub option for zones 5b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0052",
+    "common_name": "Endless Summer Hydrangea",
+    "scientific_name": "Hydrangea macrophylla",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "specimen"
+    ],
+    "maintenance": "medium",
+    "description": "Endless Summer Hydrangea is a shrub option for zones 5a-8b with part sun preference."
+  },
+  {
+    "id": "plant-0053",
+    "common_name": "Dwarf Endless Summer Hydrangea",
+    "scientific_name": "Hydrangea macrophylla 'Nana'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 2.6,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 27,
+    "landscape_use": [
+      "foundation",
+      "specimen"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Endless Summer Hydrangea is a shrub option for zones 5a-8b with part sun preference."
+  },
+  {
+    "id": "plant-0054",
+    "common_name": "Endless Summer Hydrangea 'Select'",
+    "scientific_name": "Hydrangea macrophylla 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 4,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 36,
+    "landscape_use": [
+      "foundation",
+      "specimen"
+    ],
+    "maintenance": "medium",
+    "description": "Endless Summer Hydrangea 'Select' is a shrub option for zones 5a-8b with part sun preference."
+  },
+  {
+    "id": "plant-0055",
+    "common_name": "Lantana",
+    "scientific_name": "Lantana camara",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "pollinator",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Lantana is a perennial sun option for zones 7b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0056",
+    "common_name": "Lantana Compact",
+    "scientific_name": "Lantana camara 'Compacta'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 1.95,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "pollinator",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Lantana Compact is a perennial sun option for zones 7b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0057",
+    "common_name": "Lantana 'Select'",
+    "scientific_name": "Lantana camara 'Select'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "pollinator",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Lantana 'Select' is a perennial sun option for zones 7b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0058",
+    "common_name": "Salvia",
+    "scientific_name": "Salvia greggii",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "pollinator",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Salvia is a perennial sun option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0059",
+    "common_name": "Salvia Compact",
+    "scientific_name": "Salvia greggii 'Compacta'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 1.95,
+    "mature_spread_ft": 1.95,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "pollinator",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Salvia Compact is a perennial sun option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0060",
+    "common_name": "Salvia 'Select'",
+    "scientific_name": "Salvia greggii 'Select'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "pollinator",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Salvia 'Select' is a perennial sun option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0061",
+    "common_name": "Coneflower",
+    "scientific_name": "Echinacea purpurea",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "native",
+      "pollinator"
+    ],
+    "maintenance": "low",
+    "description": "Coneflower is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0062",
+    "common_name": "Coneflower Compact",
+    "scientific_name": "Echinacea purpurea 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 1.95,
+    "mature_spread_ft": 1.3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "native",
+      "pollinator"
+    ],
+    "maintenance": "low",
+    "description": "Coneflower Compact is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0063",
+    "common_name": "Coneflower 'Select'",
+    "scientific_name": "Echinacea purpurea 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "native",
+      "pollinator"
+    ],
+    "maintenance": "low",
+    "description": "Coneflower 'Select' is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0064",
+    "common_name": "Black-eyed Susan",
+    "scientific_name": "Rudbeckia fulgida",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 2.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "native",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Black-eyed Susan is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0065",
+    "common_name": "Black-eyed Susan Compact",
+    "scientific_name": "Rudbeckia fulgida 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 1.62,
+    "mature_spread_ft": 1.3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "native",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Black-eyed Susan Compact is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0066",
+    "common_name": "Black-eyed Susan 'Select'",
+    "scientific_name": "Rudbeckia fulgida 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 2.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "native",
+      "border"
+    ],
+    "maintenance": "low",
+    "description": "Black-eyed Susan 'Select' is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0067",
+    "common_name": "Daylily",
+    "scientific_name": "Hemerocallis spp.",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 2.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "border",
+      "mass"
+    ],
+    "maintenance": "low",
+    "description": "Daylily is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0068",
+    "common_name": "Daylily Compact",
+    "scientific_name": "Hemerocallis spp. 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 1.62,
+    "mature_spread_ft": 1.3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "border",
+      "mass"
+    ],
+    "maintenance": "low",
+    "description": "Daylily Compact is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0069",
+    "common_name": "Daylily 'Select'",
+    "scientific_name": "Hemerocallis spp. 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 2.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "border",
+      "mass"
+    ],
+    "maintenance": "low",
+    "description": "Daylily 'Select' is a perennial sun option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0070",
+    "common_name": "Muhly Grass",
+    "scientific_name": "Muhlenbergia capillaris",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "native",
+      "accent"
+    ],
+    "maintenance": "low",
+    "description": "Muhly Grass is a perennial sun option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0071",
+    "common_name": "Muhly Grass Compact",
+    "scientific_name": "Muhlenbergia capillaris 'Compacta'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 1.95,
+    "mature_spread_ft": 1.95,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 13,
+    "landscape_use": [
+      "native",
+      "accent"
+    ],
+    "maintenance": "low",
+    "description": "Muhly Grass Compact is a perennial sun option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0072",
+    "common_name": "Muhly Grass 'Select'",
+    "scientific_name": "Muhlenbergia capillaris 'Select'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 18,
+    "landscape_use": [
+      "native",
+      "accent"
+    ],
+    "maintenance": "low",
+    "description": "Muhly Grass 'Select' is a perennial sun option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0073",
+    "common_name": "Crepe Myrtle",
+    "scientific_name": "Lagerstroemia indica",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 15,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "specimen"
+    ],
+    "maintenance": "low",
+    "description": "Crepe Myrtle is a tree option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0074",
+    "common_name": "Crepe Myrtle 'Heritage'",
+    "scientific_name": "Lagerstroemia indica 'Heritage'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 15,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "specimen"
+    ],
+    "maintenance": "low",
+    "description": "Crepe Myrtle 'Heritage' is a tree option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0075",
+    "common_name": "Crepe Myrtle 'Columnar'",
+    "scientific_name": "Lagerstroemia indica 'Fastigiata'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 6.75,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "specimen"
+    ],
+    "maintenance": "low",
+    "description": "Crepe Myrtle 'Columnar' is a tree option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0076",
+    "common_name": "Live Oak",
+    "scientific_name": "Quercus virginiana",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 60,
+    "mature_spread_ft": 70,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "shade"
+    ],
+    "maintenance": "low",
+    "description": "Live Oak is a tree option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0077",
+    "common_name": "Live Oak 'Heritage'",
+    "scientific_name": "Quercus virginiana 'Heritage'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 60,
+    "mature_spread_ft": 70,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "shade"
+    ],
+    "maintenance": "low",
+    "description": "Live Oak 'Heritage' is a tree option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0078",
+    "common_name": "Live Oak 'Columnar'",
+    "scientific_name": "Quercus virginiana 'Fastigiata'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 60,
+    "mature_spread_ft": 31.5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "shade"
+    ],
+    "maintenance": "low",
+    "description": "Live Oak 'Columnar' is a tree option for zones 7b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0079",
+    "common_name": "Bald Cypress",
+    "scientific_name": "Taxodium distichum",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "high",
+    "mature_height_ft": 60,
+    "mature_spread_ft": 30,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "Bald Cypress is a tree option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0080",
+    "common_name": "Bald Cypress 'Heritage'",
+    "scientific_name": "Taxodium distichum 'Heritage'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "high",
+    "mature_height_ft": 60,
+    "mature_spread_ft": 30,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "Bald Cypress 'Heritage' is a tree option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0081",
+    "common_name": "Bald Cypress 'Columnar'",
+    "scientific_name": "Taxodium distichum 'Fastigiata'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "high",
+    "mature_height_ft": 60,
+    "mature_spread_ft": 13.5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "Bald Cypress 'Columnar' is a tree option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0082",
+    "common_name": "Southern Magnolia",
+    "scientific_name": "Magnolia grandiflora",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 50,
+    "mature_spread_ft": 30,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "specimen"
+    ],
+    "maintenance": "low",
+    "description": "Southern Magnolia is a tree option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0083",
+    "common_name": "Southern Magnolia 'Heritage'",
+    "scientific_name": "Magnolia grandiflora 'Heritage'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 50,
+    "mature_spread_ft": 30,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "specimen"
+    ],
+    "maintenance": "low",
+    "description": "Southern Magnolia 'Heritage' is a tree option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0084",
+    "common_name": "Southern Magnolia 'Columnar'",
+    "scientific_name": "Magnolia grandiflora 'Fastigiata'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 50,
+    "mature_spread_ft": 13.5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "specimen"
+    ],
+    "maintenance": "low",
+    "description": "Southern Magnolia 'Columnar' is a tree option for zones 6b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0085",
+    "common_name": "Red Maple",
+    "scientific_name": "Acer rubrum",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 45,
+    "mature_spread_ft": 35,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "shade"
+    ],
+    "maintenance": "low",
+    "description": "Red Maple is a tree option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0086",
+    "common_name": "Red Maple 'Heritage'",
+    "scientific_name": "Acer rubrum 'Heritage'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 45,
+    "mature_spread_ft": 35,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "shade"
+    ],
+    "maintenance": "low",
+    "description": "Red Maple 'Heritage' is a tree option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0087",
+    "common_name": "Red Maple 'Columnar'",
+    "scientific_name": "Acer rubrum 'Fastigiata'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 45,
+    "mature_spread_ft": 15.75,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": false,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "shade"
+    ],
+    "maintenance": "low",
+    "description": "Red Maple 'Columnar' is a tree option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0088",
+    "common_name": "Flowering Dogwood",
+    "scientific_name": "Cornus florida",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 25,
+    "mature_spread_ft": 25,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "understory"
+    ],
+    "maintenance": "low",
+    "description": "Flowering Dogwood is a tree option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0089",
+    "common_name": "Flowering Dogwood 'Heritage'",
+    "scientific_name": "Cornus florida 'Heritage'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 25,
+    "mature_spread_ft": 25,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "understory"
+    ],
+    "maintenance": "low",
+    "description": "Flowering Dogwood 'Heritage' is a tree option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0090",
+    "common_name": "Flowering Dogwood 'Columnar'",
+    "scientific_name": "Cornus florida 'Fastigiata'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 25,
+    "mature_spread_ft": 11.25,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "understory"
+    ],
+    "maintenance": "low",
+    "description": "Flowering Dogwood 'Columnar' is a tree option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0091",
+    "common_name": "River Birch",
+    "scientific_name": "Betula nigra",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "high",
+    "mature_height_ft": 45,
+    "mature_spread_ft": 35,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "River Birch is a tree option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0092",
+    "common_name": "River Birch 'Heritage'",
+    "scientific_name": "Betula nigra 'Heritage'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "high",
+    "mature_height_ft": 45,
+    "mature_spread_ft": 35,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "River Birch 'Heritage' is a tree option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0093",
+    "common_name": "River Birch 'Columnar'",
+    "scientific_name": "Betula nigra 'Fastigiata'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "high",
+    "mature_height_ft": 45,
+    "mature_spread_ft": 15.75,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "River Birch 'Columnar' is a tree option for zones 5a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0094",
+    "common_name": "Eastern Redbud",
+    "scientific_name": "Cercis canadensis",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 25,
+    "mature_spread_ft": 25,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "Eastern Redbud is a tree option for zones 5a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0095",
+    "common_name": "Eastern Redbud 'Heritage'",
+    "scientific_name": "Cercis canadensis 'Heritage'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 25,
+    "mature_spread_ft": 25,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "Eastern Redbud 'Heritage' is a tree option for zones 5a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0096",
+    "common_name": "Eastern Redbud 'Columnar'",
+    "scientific_name": "Cercis canadensis 'Fastigiata'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 25,
+    "mature_spread_ft": 11.25,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 240,
+    "landscape_use": [
+      "tree",
+      "native"
+    ],
+    "maintenance": "low",
+    "description": "Eastern Redbud 'Columnar' is a tree option for zones 5a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0097",
+    "common_name": "Asiatic Jasmine",
+    "scientific_name": "Trachelospermum asiaticum",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "slope"
+    ],
+    "maintenance": "low",
+    "description": "Asiatic Jasmine is a groundcover option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0098",
+    "common_name": "Asiatic Jasmine Compact",
+    "scientific_name": "Trachelospermum asiaticum 'Compacta'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 0.65,
+    "mature_spread_ft": 1.95,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 9,
+    "landscape_use": [
+      "groundcover",
+      "slope"
+    ],
+    "maintenance": "low",
+    "description": "Asiatic Jasmine Compact is a groundcover option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0099",
+    "common_name": "Asiatic Jasmine 'Select'",
+    "scientific_name": "Trachelospermum asiaticum 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1,
+    "mature_spread_ft": 3,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "slope"
+    ],
+    "maintenance": "low",
+    "description": "Asiatic Jasmine 'Select' is a groundcover option for zones 7a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0100",
+    "common_name": "Liriope",
+    "scientific_name": "Liriope muscari",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1.5,
+    "mature_spread_ft": 1.5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "edging"
+    ],
+    "maintenance": "low",
+    "description": "Liriope is a groundcover option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0101",
+    "common_name": "Liriope Compact",
+    "scientific_name": "Liriope muscari 'Compacta'",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 0.98,
+    "mature_spread_ft": 0.98,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 9,
+    "landscape_use": [
+      "groundcover",
+      "edging"
+    ],
+    "maintenance": "low",
+    "description": "Liriope Compact is a groundcover option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0102",
+    "common_name": "Liriope 'Select'",
+    "scientific_name": "Liriope muscari 'Select'",
+    "zones": [
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 1.5,
+    "mature_spread_ft": 1.5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "edging"
+    ],
+    "maintenance": "low",
+    "description": "Liriope 'Select' is a groundcover option for zones 6a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0103",
+    "common_name": "Mondo Grass",
+    "scientific_name": "Ophiopogon japonicus",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 1,
+    "mature_spread_ft": 1,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "edging"
+    ],
+    "maintenance": "low",
+    "description": "Mondo Grass is a groundcover option for zones 6b-9a with shade sun preference."
+  },
+  {
+    "id": "plant-0104",
+    "common_name": "Mondo Grass Compact",
+    "scientific_name": "Ophiopogon japonicus 'Compacta'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 0.65,
+    "mature_spread_ft": 0.65,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 9,
+    "landscape_use": [
+      "groundcover",
+      "edging"
+    ],
+    "maintenance": "low",
+    "description": "Mondo Grass Compact is a groundcover option for zones 6b-9a with shade sun preference."
+  },
+  {
+    "id": "plant-0105",
+    "common_name": "Mondo Grass 'Select'",
+    "scientific_name": "Ophiopogon japonicus 'Select'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "shade",
+    "water": "medium",
+    "mature_height_ft": 1,
+    "mature_spread_ft": 1,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "edging"
+    ],
+    "maintenance": "low",
+    "description": "Mondo Grass 'Select' is a groundcover option for zones 6b-9a with shade sun preference."
+  },
+  {
+    "id": "plant-0106",
+    "common_name": "Creeping Phlox",
+    "scientific_name": "Phlox subulata",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 0.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "slope"
+    ],
+    "maintenance": "low",
+    "description": "Creeping Phlox is a groundcover option for zones 5a-8a with full sun preference."
+  },
+  {
+    "id": "plant-0107",
+    "common_name": "Creeping Phlox Compact",
+    "scientific_name": "Phlox subulata 'Compacta'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 0.33,
+    "mature_spread_ft": 1.3,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 9,
+    "landscape_use": [
+      "groundcover",
+      "slope"
+    ],
+    "maintenance": "low",
+    "description": "Creeping Phlox Compact is a groundcover option for zones 5a-8a with full sun preference."
+  },
+  {
+    "id": "plant-0108",
+    "common_name": "Creeping Phlox 'Select'",
+    "scientific_name": "Phlox subulata 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 0.5,
+    "mature_spread_ft": 2,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 12,
+    "landscape_use": [
+      "groundcover",
+      "slope"
+    ],
+    "maintenance": "low",
+    "description": "Creeping Phlox 'Select' is a groundcover option for zones 5a-8a with full sun preference."
+  },
+  {
+    "id": "plant-0109",
+    "common_name": "American Beautyberry",
+    "scientific_name": "Callicarpa americana",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 6,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 60,
+    "landscape_use": [
+      "native",
+      "wildlife"
+    ],
+    "maintenance": "low",
+    "description": "American Beautyberry is a native shrub option for zones 6b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0110",
+    "common_name": "Dwarf American Beautyberry",
+    "scientific_name": "Callicarpa americana 'Nana'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 3.9,
+    "mature_spread_ft": 3.9,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 45,
+    "landscape_use": [
+      "native",
+      "wildlife"
+    ],
+    "maintenance": "low",
+    "description": "Dwarf American Beautyberry is a native shrub option for zones 6b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0111",
+    "common_name": "American Beautyberry 'Select'",
+    "scientific_name": "Callicarpa americana 'Select'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 6,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 60,
+    "landscape_use": [
+      "native",
+      "wildlife"
+    ],
+    "maintenance": "low",
+    "description": "American Beautyberry 'Select' is a native shrub option for zones 6b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0112",
+    "common_name": "Virginia Sweetspire",
+    "scientific_name": "Itea virginica",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 60,
+    "landscape_use": [
+      "native",
+      "rain_garden"
+    ],
+    "maintenance": "low",
+    "description": "Virginia Sweetspire is a native shrub option for zones 5a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0113",
+    "common_name": "Dwarf Virginia Sweetspire",
+    "scientific_name": "Itea virginica 'Nana'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 3.25,
+    "mature_spread_ft": 3.25,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 45,
+    "landscape_use": [
+      "native",
+      "rain_garden"
+    ],
+    "maintenance": "low",
+    "description": "Dwarf Virginia Sweetspire is a native shrub option for zones 5a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0114",
+    "common_name": "Virginia Sweetspire 'Select'",
+    "scientific_name": "Itea virginica 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 60,
+    "landscape_use": [
+      "native",
+      "rain_garden"
+    ],
+    "maintenance": "low",
+    "description": "Virginia Sweetspire 'Select' is a native shrub option for zones 5a-9a with part sun preference."
+  },
+  {
+    "id": "plant-0115",
+    "common_name": "Spicebush",
+    "scientific_name": "Lindera benzoin",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 9,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 60,
+    "landscape_use": [
+      "native",
+      "understory"
+    ],
+    "maintenance": "low",
+    "description": "Spicebush is a native shrub option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0116",
+    "common_name": "Dwarf Spicebush",
+    "scientific_name": "Lindera benzoin 'Nana'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 5.85,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 45,
+    "landscape_use": [
+      "native",
+      "understory"
+    ],
+    "maintenance": "low",
+    "description": "Dwarf Spicebush is a native shrub option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0117",
+    "common_name": "Spicebush 'Select'",
+    "scientific_name": "Lindera benzoin 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 9,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 60,
+    "landscape_use": [
+      "native",
+      "understory"
+    ],
+    "maintenance": "low",
+    "description": "Spicebush 'Select' is a native shrub option for zones 5a-8a with part sun preference."
+  },
+  {
+    "id": "plant-0118",
+    "common_name": "Crossvine",
+    "scientific_name": "Bignonia capreolata",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 96,
+    "landscape_use": [
+      "native",
+      "vine"
+    ],
+    "maintenance": "medium",
+    "description": "Crossvine is a vine option for zones 6b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0119",
+    "common_name": "Dwarf Crossvine",
+    "scientific_name": "Bignonia capreolata 'Nana'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 13.0,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "native",
+      "vine"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Crossvine is a vine option for zones 6b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0120",
+    "common_name": "Crossvine 'Select'",
+    "scientific_name": "Bignonia capreolata 'Select'",
+    "zones": [
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 96,
+    "landscape_use": [
+      "native",
+      "vine"
+    ],
+    "maintenance": "medium",
+    "description": "Crossvine 'Select' is a vine option for zones 6b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0121",
+    "common_name": "Confederate Jasmine",
+    "scientific_name": "Trachelospermum jasminoides",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 15,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 96,
+    "landscape_use": [
+      "vine",
+      "fragrant"
+    ],
+    "maintenance": "medium",
+    "description": "Confederate Jasmine is a vine option for zones 7b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0122",
+    "common_name": "Dwarf Confederate Jasmine",
+    "scientific_name": "Trachelospermum jasminoides 'Nana'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 9.75,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "vine",
+      "fragrant"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Confederate Jasmine is a vine option for zones 7b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0123",
+    "common_name": "Confederate Jasmine 'Select'",
+    "scientific_name": "Trachelospermum jasminoides 'Select'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "part",
+    "water": "medium",
+    "mature_height_ft": 15,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 96,
+    "landscape_use": [
+      "vine",
+      "fragrant"
+    ],
+    "maintenance": "medium",
+    "description": "Confederate Jasmine 'Select' is a vine option for zones 7b-9a with part sun preference."
+  },
+  {
+    "id": "plant-0124",
+    "common_name": "Coral Honeysuckle",
+    "scientific_name": "Lonicera sempervirens",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 96,
+    "landscape_use": [
+      "native",
+      "vine"
+    ],
+    "maintenance": "medium",
+    "description": "Coral Honeysuckle is a vine option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0125",
+    "common_name": "Dwarf Coral Honeysuckle",
+    "scientific_name": "Lonicera sempervirens 'Nana'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 13.0,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "native",
+      "vine"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Coral Honeysuckle is a vine option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0126",
+    "common_name": "Coral Honeysuckle 'Select'",
+    "scientific_name": "Lonicera sempervirens 'Select'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 20,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "mixed",
+    "foliage_type": "semi-evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 96,
+    "landscape_use": [
+      "native",
+      "vine"
+    ],
+    "maintenance": "medium",
+    "description": "Coral Honeysuckle 'Select' is a vine option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0127",
+    "common_name": "Agave",
+    "scientific_name": "Agave americana",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 30,
+    "landscape_use": [
+      "accent",
+      "xeric"
+    ],
+    "maintenance": "low",
+    "description": "Agave is a xeric option for zones 8a-9b with full sun preference."
+  },
+  {
+    "id": "plant-0128",
+    "common_name": "Dwarf Agave",
+    "scientific_name": "Agave americana 'Nana'",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3.25,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 22,
+    "landscape_use": [
+      "accent",
+      "xeric"
+    ],
+    "maintenance": "low",
+    "description": "Dwarf Agave is a xeric option for zones 8a-9b with full sun preference."
+  },
+  {
+    "id": "plant-0129",
+    "common_name": "Agave 'Select'",
+    "scientific_name": "Agave americana 'Select'",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 5,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 30,
+    "landscape_use": [
+      "accent",
+      "xeric"
+    ],
+    "maintenance": "low",
+    "description": "Agave 'Select' is a xeric option for zones 8a-9b with full sun preference."
+  },
+  {
+    "id": "plant-0130",
+    "common_name": "Yucca",
+    "scientific_name": "Yucca filamentosa",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 30,
+    "landscape_use": [
+      "xeric",
+      "accent"
+    ],
+    "maintenance": "low",
+    "description": "Yucca is a xeric option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0131",
+    "common_name": "Dwarf Yucca",
+    "scientific_name": "Yucca filamentosa 'Nana'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 1.95,
+    "mature_spread_ft": 2.6,
+    "growth_rate": "slow",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 22,
+    "landscape_use": [
+      "xeric",
+      "accent"
+    ],
+    "maintenance": "low",
+    "description": "Dwarf Yucca is a xeric option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0132",
+    "common_name": "Yucca 'Select'",
+    "scientific_name": "Yucca filamentosa 'Select'",
+    "zones": [
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3,
+    "mature_spread_ft": 4,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 30,
+    "landscape_use": [
+      "xeric",
+      "accent"
+    ],
+    "maintenance": "low",
+    "description": "Yucca 'Select' is a xeric option for zones 5b-9a with full sun preference."
+  },
+  {
+    "id": "plant-0133",
+    "common_name": "Texas Sage",
+    "scientific_name": "Leucophyllum frutescens",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 6,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 30,
+    "landscape_use": [
+      "xeric",
+      "screen"
+    ],
+    "maintenance": "low",
+    "description": "Texas Sage is a xeric option for zones 7b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0134",
+    "common_name": "Dwarf Texas Sage",
+    "scientific_name": "Leucophyllum frutescens 'Nana'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 3.9,
+    "mature_spread_ft": 3.9,
+    "growth_rate": "slow",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 22,
+    "landscape_use": [
+      "xeric",
+      "screen"
+    ],
+    "maintenance": "low",
+    "description": "Dwarf Texas Sage is a xeric option for zones 7b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0135",
+    "common_name": "Texas Sage 'Select'",
+    "scientific_name": "Leucophyllum frutescens 'Select'",
+    "zones": [
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 6,
+    "growth_rate": "moderate",
+    "bloom_season": "summer",
+    "bloom_color": "mixed",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 30,
+    "landscape_use": [
+      "xeric",
+      "screen"
+    ],
+    "maintenance": "low",
+    "description": "Texas Sage 'Select' is a xeric option for zones 7b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0136",
+    "common_name": "Blueberry",
+    "scientific_name": "Vaccinium corymbosum",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "native"
+    ],
+    "maintenance": "medium",
+    "description": "Blueberry is a edible option for zones 5a-8a with full sun preference."
+  },
+  {
+    "id": "plant-0137",
+    "common_name": "Dwarf Blueberry",
+    "scientific_name": "Vaccinium corymbosum 'Nana'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 3.9,
+    "mature_spread_ft": 3.25,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 54,
+    "landscape_use": [
+      "edible",
+      "native"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Blueberry is a edible option for zones 5a-8a with full sun preference."
+  },
+  {
+    "id": "plant-0138",
+    "common_name": "Blueberry 'Select'",
+    "scientific_name": "Vaccinium corymbosum 'Select'",
+    "zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 6,
+    "mature_spread_ft": 5,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Northeast",
+      "Midwest",
+      "Southeast",
+      "South"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "native"
+    ],
+    "maintenance": "medium",
+    "description": "Blueberry 'Select' is a edible option for zones 5a-8a with full sun preference."
+  },
+  {
+    "id": "plant-0139",
+    "common_name": "Fig",
+    "scientific_name": "Ficus carica",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 15,
+    "mature_spread_ft": 15,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "tree"
+    ],
+    "maintenance": "medium",
+    "description": "Fig is a edible option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0140",
+    "common_name": "Dwarf Fig",
+    "scientific_name": "Ficus carica 'Nana'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 9.75,
+    "mature_spread_ft": 9.75,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 54,
+    "landscape_use": [
+      "edible",
+      "tree"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Fig is a edible option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0141",
+    "common_name": "Fig 'Select'",
+    "scientific_name": "Ficus carica 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 15,
+    "mature_spread_ft": 15,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "tree"
+    ],
+    "maintenance": "medium",
+    "description": "Fig 'Select' is a edible option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0142",
+    "common_name": "Pomegranate",
+    "scientific_name": "Punica granatum",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 12,
+    "mature_spread_ft": 10,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "xeric"
+    ],
+    "maintenance": "medium",
+    "description": "Pomegranate is a edible option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0143",
+    "common_name": "Dwarf Pomegranate",
+    "scientific_name": "Punica granatum 'Nana'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 7.8,
+    "mature_spread_ft": 6.5,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 54,
+    "landscape_use": [
+      "edible",
+      "xeric"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Pomegranate is a edible option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0144",
+    "common_name": "Pomegranate 'Select'",
+    "scientific_name": "Punica granatum 'Select'",
+    "zones": [
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a"
+    ],
+    "sun": "full",
+    "water": "low",
+    "mature_height_ft": 12,
+    "mature_spread_ft": 10,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "deciduous",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Midwest",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "xeric"
+    ],
+    "maintenance": "medium",
+    "description": "Pomegranate 'Select' is a edible option for zones 7a-9a with full sun preference."
+  },
+  {
+    "id": "plant-0145",
+    "common_name": "Meyer Lemon",
+    "scientific_name": "Citrus x meyeri",
+    "zones": [
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 10,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "container"
+    ],
+    "maintenance": "medium",
+    "description": "Meyer Lemon is a edible option for zones 8b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0146",
+    "common_name": "Dwarf Meyer Lemon",
+    "scientific_name": "Citrus x meyeri 'Nana'",
+    "zones": [
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 6.5,
+    "mature_spread_ft": 5.2,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 54,
+    "landscape_use": [
+      "edible",
+      "container"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Meyer Lemon is a edible option for zones 8b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0147",
+    "common_name": "Meyer Lemon 'Select'",
+    "scientific_name": "Citrus x meyeri 'Select'",
+    "zones": [
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 10,
+    "mature_spread_ft": 8,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "container"
+    ],
+    "maintenance": "medium",
+    "description": "Meyer Lemon 'Select' is a edible option for zones 8b-9b with full sun preference."
+  },
+  {
+    "id": "plant-0148",
+    "common_name": "Satsuma Mandarin",
+    "scientific_name": "Citrus unshiu",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 12,
+    "mature_spread_ft": 10,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "tree"
+    ],
+    "maintenance": "medium",
+    "description": "Satsuma Mandarin is a edible option for zones 8a-9b with full sun preference."
+  },
+  {
+    "id": "plant-0149",
+    "common_name": "Dwarf Satsuma Mandarin",
+    "scientific_name": "Citrus unshiu 'Nana'",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 7.8,
+    "mature_spread_ft": 6.5,
+    "growth_rate": "slow",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 54,
+    "landscape_use": [
+      "edible",
+      "tree"
+    ],
+    "maintenance": "medium",
+    "description": "Dwarf Satsuma Mandarin is a edible option for zones 8a-9b with full sun preference."
+  },
+  {
+    "id": "plant-0150",
+    "common_name": "Satsuma Mandarin 'Select'",
+    "scientific_name": "Citrus unshiu 'Select'",
+    "zones": [
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sun": "full",
+    "water": "medium",
+    "mature_height_ft": 12,
+    "mature_spread_ft": 10,
+    "growth_rate": "moderate",
+    "bloom_season": "spring",
+    "bloom_color": "white",
+    "foliage_type": "evergreen",
+    "deer_resistant": true,
+    "native_regions": [
+      "Southeast",
+      "South",
+      "Southwest",
+      "California"
+    ],
+    "spacing_inches": 72,
+    "landscape_use": [
+      "edible",
+      "tree"
+    ],
+    "maintenance": "medium",
+    "description": "Satsuma Mandarin 'Select' is a edible option for zones 8a-9b with full sun preference."
+  }
+]

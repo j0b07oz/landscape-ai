@@ -1,0 +1,80 @@
+{
+  "mulch": {
+    "hardwood_mulch": {
+      "price_range": [34, 46, 62],
+      "coverage_cu_yd_at_3in_sqft": 108
+    },
+    "pine_straw": {
+      "price_range": [24, 34, 48],
+      "coverage_cu_yd_at_3in_sqft": 95
+    },
+    "rubber_mulch": {
+      "price_range": [85, 110, 145],
+      "coverage_cu_yd_at_3in_sqft": 90
+    }
+  },
+  "soil_amendments": {
+    "compost": {
+      "price_range": [36, 52, 74]
+    },
+    "topsoil": {
+      "price_range": [28, 40, 60]
+    },
+    "peat": {
+      "price_range": [45, 60, 84]
+    }
+  },
+  "hardscape": {
+    "concrete_pavers": {
+      "price_range": [4.8, 7.6, 11.5]
+    },
+    "flagstone": {
+      "price_range": [8.2, 13.5, 20.0]
+    },
+    "pea_gravel": {
+      "price_range": [2.1, 3.6, 5.4]
+    },
+    "decomposed_granite": {
+      "price_range": [2.8, 4.4, 6.3]
+    }
+  },
+  "edging": {
+    "steel": {
+      "price_range": [2.4, 4.1, 6.3]
+    },
+    "plastic": {
+      "price_range": [1.1, 1.8, 2.9]
+    },
+    "stone": {
+      "price_range": [5.0, 8.0, 12.0]
+    }
+  },
+  "irrigation": {
+    "drip_line": {
+      "price_range": [0.45, 0.66, 1.05]
+    },
+    "sprinkler_head": {
+      "price_range": [6.5, 10.5, 18.0]
+    },
+    "timer": {
+      "price_range": [35.0, 65.0, 120.0]
+    }
+  },
+  "accessories": {
+    "landscape_fabric": {
+      "price_range": [0.2, 0.35, 0.6]
+    },
+    "stakes": {
+      "price_range": [1.5, 2.5, 4.0]
+    },
+    "ties": {
+      "price_range": [0.15, 0.3, 0.55]
+    }
+  },
+  "plants": {
+    "default": {
+      "price_range": [8.0, 14.0, 24.0]
+    }
+  }
+}
+
