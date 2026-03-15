@@ -253,9 +253,16 @@ def render_layout_svg(output_path: str | None = None) -> str:
     width_ft = max(1.0, max_x - min_x)
     height_ft = max(1.0, max_y - min_y)
 
-    px_per_ft = 10
-    margin = 80
-    legend_width = 250
+    # Scale resolution based on lot size: larger lots get fewer px/ft to keep images reasonable.
+    lot_area = width_ft * height_ft
+    if lot_area > 10000:
+        px_per_ft = 12
+    elif lot_area > 4000:
+        px_per_ft = 16
+    else:
+        px_per_ft = 20
+    margin = 100
+    legend_width = 280
     width_px = int(width_ft * px_per_ft) + (margin * 2) + legend_width
     height_px = int(height_ft * px_per_ft) + (margin * 2)
 
@@ -297,23 +304,38 @@ def render_layout_svg(output_path: str | None = None) -> str:
         center = _centroid(zone.shape_points)
         cx, cy = map_point(center)
         label = zone.label or zone.zone_type.replace("_", " ").title()
+        # Scale label font size to zone area so small zones get smaller text.
+        zone_area_px = _polygon_area(zone.shape_points) * (px_per_ft ** 2)
+        label_font = max(9, min(16, int(zone_area_px ** 0.25)))
+        # Add a semi-transparent background pill behind the text for readability.
+        text_width_est = len(label) * label_font * 0.55
+        drawing.add(
+            drawing.rect(
+                insert=(cx - text_width_est / 2 - 4, cy - label_font + 1),
+                size=(text_width_est + 8, label_font + 6),
+                rx=3, ry=3,
+                fill="white",
+                fill_opacity=0.7,
+            )
+        )
         drawing.add(
             drawing.text(
                 label,
                 insert=(cx, cy),
-                font_size=12,
+                font_size=label_font,
                 text_anchor="middle",
                 fill="#1a1a1a",
                 font_family="Arial",
             )
         )
 
-    # North arrow.
+    # North arrow — "N" at the tip (top), "S" at the base (bottom).
     nx = margin + int(width_ft * px_per_ft) - 30
-    ny = margin + 20
-    drawing.add(drawing.line(start=(nx, ny + 25), end=(nx, ny - 15), stroke="#111", stroke_width=2))
+    ny = margin + 40
+    drawing.add(drawing.text("N", insert=(nx, ny - 32), text_anchor="middle", font_size=13, font_weight="bold", font_family="Arial", fill="#111"))
     drawing.add(drawing.polygon(points=[(nx, ny - 20), (nx - 6, ny - 8), (nx + 6, ny - 8)], fill="#111"))
-    drawing.add(drawing.text("N", insert=(nx, ny + 42), text_anchor="middle", font_size=12, font_family="Arial"))
+    drawing.add(drawing.line(start=(nx, ny + 25), end=(nx, ny - 15), stroke="#111", stroke_width=2))
+    drawing.add(drawing.text("S", insert=(nx, ny + 42), text_anchor="middle", font_size=11, font_family="Arial", fill="#555"))
 
     # Scale bar (10 ft).
     bar_len = px_per_ft * 10
@@ -331,13 +353,13 @@ def render_layout_svg(output_path: str | None = None) -> str:
     )
     drawing.add(drawing.text("10 ft", insert=(bar_x + (bar_len / 2), bar_y - 10), text_anchor="middle", font_size=11))
 
-    legend_x = margin + int(width_ft * px_per_ft) + 30
-    legend_y = margin + 10
+    legend_x = margin + int(width_ft * px_per_ft) + 40
+    legend_y = margin + 20
     drawing.add(
         drawing.text(
             "Legend",
             insert=(legend_x, legend_y),
-            font_size=16,
+            font_size=18,
             font_weight="bold",
             fill="#111",
             font_family="Arial",
@@ -345,19 +367,32 @@ def render_layout_svg(output_path: str | None = None) -> str:
     )
     row = 1
     for zone_type in sorted(legend_types):
-        y = legend_y + (row * 22)
+        y = legend_y + (row * 26)
         fill = layout.color_scheme.get(zone_type, DEFAULT_COLORS.get(zone_type, "#999999"))
-        drawing.add(drawing.rect(insert=(legend_x, y - 11), size=(14, 14), fill=fill, stroke="#222"))
+        drawing.add(drawing.rect(insert=(legend_x, y - 13), size=(16, 16), fill=fill, stroke="#222", rx=2, ry=2))
         drawing.add(
             drawing.text(
                 zone_type.replace("_", " ").title(),
-                insert=(legend_x + 22, y),
-                font_size=12,
+                insert=(legend_x + 24, y),
+                font_size=13,
                 fill="#222",
                 font_family="Arial",
             )
         )
         row += 1
+
+    # Show lot dimensions in footer.
+    dim_text = f"{width_ft:.0f} ft × {height_ft:.0f} ft ({width_ft * height_ft:.0f} sq ft)"
+    drawing.add(
+        drawing.text(
+            dim_text,
+            insert=(margin + int(width_ft * px_per_ft) / 2, height_px - margin + 50),
+            text_anchor="middle",
+            font_size=12,
+            fill="#555",
+            font_family="Arial",
+        )
+    )
 
     svg_string = drawing.tostring()
     if output_path:

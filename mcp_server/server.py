@@ -82,7 +82,14 @@ def build_server() -> FastMCP:
         style_preset: str | None = None,
         initial_zones: list[dict[str, Any]] | None = None,
     ) -> dict[str, Any]:
-        """Initialize a layout from a lot boundary, style preset, and optional starter zones."""
+        """Initialize a layout from a lot boundary, style preset, and optional starter zones.
+
+        Ask the user for their preferred style (modern_minimalist,
+        southern_traditional, woodland_naturalistic, etc.) and pass it as
+        style_preset.  If lot dimensions were set via set_site_conditions the
+        lot_boundary can be omitted and will default to a rectangle matching
+        those dimensions.
+        """
         return layout_tools.create_layout(
             lot_boundary=lot_boundary,
             style_preset=style_preset,
@@ -136,7 +143,14 @@ def build_server() -> FastMCP:
         irrigation: str | None = None,
         dimensions: dict[str, float] | None = None,
     ) -> dict[str, Any]:
-        """Set manual site conditions and infer hardiness zone from zip code."""
+        """Set manual site conditions and infer hardiness zone from zip code.
+
+        IMPORTANT: Always ask the user for approximate lot dimensions
+        (width_ft × depth_ft) so that layouts and plant quantities are
+        correctly scaled.  Pass them as dimensions={"width_ft": ..., "depth_ft": ...}.
+        Also ask for style preference and orientation (which direction the
+        front of the house faces: north, south, east, or west).
+        """
         return site_tools.set_site_conditions(
             zip_code=zip_code,
             soil_type=soil_type,

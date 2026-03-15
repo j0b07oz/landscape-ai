@@ -119,8 +119,9 @@ def _draw_zone_overlay(base_img: Image.Image) -> Image.Image:
     state = get_state()
     overlay = Image.new("RGBA", base_img.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay, "RGBA")
-    font = _load_font(16)
     bounds = _layout_bounds()
+    # Scale font to image size so labels don't dominate small renders.
+    base_font_size = max(11, min(20, base_img.size[0] // 100))
 
     for zone in state.layout.zones:
         if not zone.shape_points:
@@ -146,6 +147,15 @@ def _draw_zone_overlay(base_img: Image.Image) -> Image.Image:
         label = zone.label or zone.zone_type.replace("_", " ").title()
         cx = sum(point[0] for point in points) // len(points)
         cy = sum(point[1] for point in points) // len(points)
+        # Scale label font to approximate zone pixel area to prevent overlap.
+        xs = [p[0] for p in points]
+        ys = [p[1] for p in points]
+        zone_pixel_span = max(1, (max(xs) - min(xs)), (max(ys) - min(ys)))
+        font_size = max(9, min(base_font_size, int(zone_pixel_span * 0.12)))
+        font = _load_font(font_size)
+        # Draw text with a subtle white outline for readability.
+        for dx, dy in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
+            draw.text((cx + dx, cy + dy), label, fill=(255, 255, 255, 180), font=font, anchor="mm")
         draw.text((cx, cy), label, fill=(10, 10, 10, 240), font=font, anchor="mm")
 
     return Image.alpha_composite(base_img.convert("RGBA"), overlay)

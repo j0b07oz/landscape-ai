@@ -18,8 +18,13 @@ description: >
 - User asks for landscaping materials quantities, shopping list, or cost estimate.
 
 ## Standard Workflow
-1. Assess
+1. Gather Info
    - Ask for zip code, maintenance preference, budget, and style if not provided.
+   - **Always ask for the approximate lot/area dimensions** (width × depth in feet)
+     so that layouts and plant quantities are correctly scaled.  If the user is
+     unsure, suggest estimating from Google Maps or pacing it off.
+   - **Ask for a style preference** — e.g. modern minimalist, southern traditional,
+     woodland naturalistic, cottage garden, xeric, formal, or mixed.
    - If a photo is available, run analysis first and store site context.
 2. Design
    - Create or apply a layout style preset.
