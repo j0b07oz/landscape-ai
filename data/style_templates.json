@@ -181,6 +181,127 @@
         "shape_points": [{"x": 0.45, "y": 0.56}, {"x": 0.55, "y": 0.56}, {"x": 0.55, "y": 0.95}, {"x": 0.45, "y": 0.95}]
       }
     ]
+  },
+  "formal_garden": {
+    "description": "Symmetrical geometry with clipped hedges, axial paths, and structured planting beds.",
+    "color_scheme": {
+      "lawn": "#7fb862",
+      "planting_bed": "#3d6b38",
+      "hardscape_patio": "#8a8276",
+      "hardscape_path": "#a09585"
+    },
+    "material_choices": {
+      "patio": "bluestone",
+      "path": "brick",
+      "mulch": "hardwood_mulch"
+    },
+    "plant_palette": ["Boxwood", "Japanese Holly", "Lavender", "Peony", "Hydrangea"],
+    "zones": [
+      {
+        "zone_type": "lawn",
+        "label": "Central Lawn",
+        "shape_points": [{"x": 0.15, "y": 0.1}, {"x": 0.85, "y": 0.1}, {"x": 0.85, "y": 0.55}, {"x": 0.15, "y": 0.55}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Left Border",
+        "material": "hardwood_mulch",
+        "shape_points": [{"x": 0.02, "y": 0.08}, {"x": 0.12, "y": 0.08}, {"x": 0.12, "y": 0.92}, {"x": 0.02, "y": 0.92}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Right Border",
+        "material": "hardwood_mulch",
+        "shape_points": [{"x": 0.88, "y": 0.08}, {"x": 0.98, "y": 0.08}, {"x": 0.98, "y": 0.92}, {"x": 0.88, "y": 0.92}]
+      },
+      {
+        "zone_type": "hardscape_path",
+        "label": "Axial Path",
+        "material": "brick",
+        "shape_points": [{"x": 0.46, "y": 0.05}, {"x": 0.54, "y": 0.05}, {"x": 0.54, "y": 0.95}, {"x": 0.46, "y": 0.95}]
+      },
+      {
+        "zone_type": "hardscape_patio",
+        "label": "Terrace",
+        "material": "bluestone",
+        "shape_points": [{"x": 0.25, "y": 0.6}, {"x": 0.75, "y": 0.6}, {"x": 0.75, "y": 0.85}, {"x": 0.25, "y": 0.85}]
+      }
+    ]
+  },
+  "native_meadow": {
+    "description": "Prairie-inspired design with native grasses, wildflowers, and minimal lawn.",
+    "color_scheme": {
+      "lawn": "#9db87a",
+      "planting_bed": "#6a8c4e",
+      "hardscape_path": "#b5a38a"
+    },
+    "material_choices": {
+      "path": "mown_path",
+      "mulch": "leaf_mulch"
+    },
+    "plant_palette": ["Switchgrass", "Coneflower", "Black-eyed Susan", "Little Bluestem", "Butterfly Weed", "Liatris"],
+    "zones": [
+      {
+        "zone_type": "planting_bed",
+        "label": "Meadow North",
+        "material": "leaf_mulch",
+        "shape_points": [{"x": 0.04, "y": 0.04}, {"x": 0.96, "y": 0.04}, {"x": 0.96, "y": 0.45}, {"x": 0.04, "y": 0.45}]
+      },
+      {
+        "zone_type": "hardscape_path",
+        "label": "Mown Walk",
+        "material": "mown_path",
+        "shape_points": [{"x": 0.35, "y": 0.47}, {"x": 0.65, "y": 0.47}, {"x": 0.65, "y": 0.53}, {"x": 0.35, "y": 0.53}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Meadow South",
+        "material": "leaf_mulch",
+        "shape_points": [{"x": 0.04, "y": 0.55}, {"x": 0.96, "y": 0.55}, {"x": 0.96, "y": 0.96}, {"x": 0.04, "y": 0.96}]
+      }
+    ]
+  },
+  "mediterranean": {
+    "description": "Warm tones with drought-tolerant plantings, gravel paths, and terracotta accents.",
+    "color_scheme": {
+      "lawn": "#a0b56e",
+      "planting_bed": "#6d7f46",
+      "hardscape_patio": "#c4a882",
+      "hardscape_path": "#b09a78",
+      "accent": "#c06030"
+    },
+    "material_choices": {
+      "patio": "terracotta_tile",
+      "path": "decomposed_granite",
+      "mulch": "gravel"
+    },
+    "plant_palette": ["Lavender", "Rosemary", "Agapanthus", "Olive", "Red Yucca", "Mexican Feather Grass"],
+    "zones": [
+      {
+        "zone_type": "hardscape_patio",
+        "label": "Courtyard",
+        "material": "terracotta_tile",
+        "shape_points": [{"x": 0.25, "y": 0.3}, {"x": 0.75, "y": 0.3}, {"x": 0.75, "y": 0.7}, {"x": 0.25, "y": 0.7}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Herb Border",
+        "material": "gravel",
+        "shape_points": [{"x": 0.03, "y": 0.05}, {"x": 0.22, "y": 0.05}, {"x": 0.22, "y": 0.95}, {"x": 0.03, "y": 0.95}]
+      },
+      {
+        "zone_type": "planting_bed",
+        "label": "Succulent Bed",
+        "material": "gravel",
+        "shape_points": [{"x": 0.78, "y": 0.05}, {"x": 0.97, "y": 0.05}, {"x": 0.97, "y": 0.95}, {"x": 0.78, "y": 0.95}]
+      },
+      {
+        "zone_type": "hardscape_path",
+        "label": "Gravel Walk",
+        "material": "decomposed_granite",
+        "shape_points": [{"x": 0.4, "y": 0.05}, {"x": 0.6, "y": 0.05}, {"x": 0.6, "y": 0.28}, {"x": 0.4, "y": 0.28}]
+      }
+    ]
   }
 }
 
